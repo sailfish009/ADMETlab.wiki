@@ -13,3 +13,7 @@ pip install numpy
 pip install scipy
 
 pip install pandas
+
+https://gaussian37.github.io/ml-sklearn-saving-model/
+
+https://stackabuse.com/scikit-learn-save-and-restore-models/
